@@ -1,6 +1,6 @@
 # Template file for 'keymapper'
 pkgname=keymapper
-version=5.7.1
+version=5.8.1
 revision=1
 build_style=cmake
 configure_args="-DVERSION=${version}"
@@ -12,7 +12,7 @@ license="GPL-3.0-only"
 homepage="https://github.com/houmain/keymapper"
 changelog="https://raw.githubusercontent.com/houmain/keymapper/main/CHANGELOG.md"
 distfiles="https://github.com/houmain/keymapper/archive/refs/tags/${version}.tar.gz"
-checksum=912041946525431a5db188c0e8827028039185895580f348a0f904918b7cc469
+checksum=5b8851c67945803648d5b7392e1a954abb52de50b42013c46e2d44cb973116e4
 
 post_install() {
 	vsv keymapperd

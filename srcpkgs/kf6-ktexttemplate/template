@@ -1,11 +1,9 @@
 # Template file for 'kf6-ktexttemplate'
 # group=kde-frameworks
 pkgname=kf6-ktexttemplate
-version=6.29.0
+version=6.32.0
 revision=1
 build_style=cmake
-configure_args="-DKDE_INSTALL_QMLDIR=lib/qt6/qml
- -DKDE_INSTALL_QTPLUGINDIR=lib/qt6/plugins"
 hostmakedepends="extra-cmake-modules qt6-tools qt6-base
  qt6-declarative-host-tools"
 makedepends="qt6-declarative-devel"
@@ -14,7 +12,7 @@ maintainer="John <me@johnnynator.dev>"
 license="LGPL-2.1-or-later"
 homepage="https://invent.kde.org/frameworks/ktexttemplate"
 distfiles="${KDE_SITE}/frameworks/${version%.*}/${pkgname#kf6-}-${version}.tar.xz"
-checksum=6ca3b4be8a76fff109297a5c6b1d23f5d55fa4b4110575d4c3287ee8b10619a9
+checksum=074a1616a41600b358e20c40cab16113906c2394600a4fdc62a22696cc3d4156
 
 # stage builds
 makedepends+=" kf6-base"

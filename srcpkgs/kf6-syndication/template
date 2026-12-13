@@ -1,7 +1,7 @@
 # Template file for 'kf6-syndication'
 # group=kde-frameworks
 pkgname=kf6-syndication
-version=6.29.0
+version=6.32.0
 revision=1
 build_style=cmake
 hostmakedepends="extra-cmake-modules qt6-tools qt6-base"
@@ -11,7 +11,7 @@ maintainer="John <me@johnnynator.dev>"
 license="LGPL-2.1-or-later"
 homepage="https://invent.kde.org/frameworks/syndication"
 distfiles="${KDE_SITE}/frameworks/${version%.*}/${pkgname#kf6-}-${version}.tar.xz"
-checksum=f5a00d13eaf0401e9e4f3ffccda4876e2bcf84fb8dc2613a5d087971b377df1f
+checksum=a1fc7e412e56ed9e457edd8c7295865007f89ea082c829245667f5321babfdf0
 
 # stage builds
 makedepends+=" kf6-base"

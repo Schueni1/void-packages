@@ -1,11 +1,9 @@
 # Template file for 'kf6-kio'
 # group=kde-frameworks
 pkgname=kf6-kio
-version=6.29.0
+version=6.32.0
 revision=1
 build_style=cmake
-configure_args="-DKDE_INSTALL_QMLDIR=lib/qt6/qml
- -DKDE_INSTALL_QTPLUGINDIR=lib/qt6/plugins"
 hostmakedepends="extra-cmake-modules qt6-tools qt6-base
  gettext kf6-kdoctools kf6-kconfig kf6-kauth-tools"
 makedepends="kf6-karchive-devel kf6-kauth-devel kf6-kbookmarks-devel
@@ -20,7 +18,7 @@ maintainer="John <me@johnnynator.dev>"
 license="LGPL-2.1-or-later"
 homepage="https://invent.kde.org/frameworks/kio"
 distfiles="${KDE_SITE}/frameworks/${version%.*}/${pkgname#kf6-}-${version}.tar.xz"
-checksum=9f06313cd7d6cdde8db43067126d650fc5cc904b6f0b89159274a03e4805a91a
+checksum=d16d302a3db7a140703082f0a9a7c7127a5bff795c497f2ae7f8cbb53b100b59
 
 # stage builds
 makedepends+=" kf6-base"

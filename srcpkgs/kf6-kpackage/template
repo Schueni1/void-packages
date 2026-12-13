@@ -1,11 +1,10 @@
 # Template file for 'kf6-kpackage'
 # group=kde-frameworks
 pkgname=kf6-kpackage
-version=6.29.0
+version=6.32.0
 revision=1
 build_style=cmake
-hostmakedepends="extra-cmake-modules qt6-tools qt6-base kf6-kdoctools
- gettext"
+hostmakedepends="extra-cmake-modules qt6-tools qt6-base kf6-kdoctools gettext"
 makedepends="kf6-karchive-devel kf6-kcoreaddons-devel kf6-ki18n-devel
  kf6-kdoctools-devel"
 short_desc="Aplications to manage user installable packages of non-binary assets"
@@ -13,7 +12,7 @@ maintainer="John <me@johnnynator.dev>"
 license="LGPL-2.1-or-later"
 homepage="https://invent.kde.org/frameworks/kpackage"
 distfiles="${KDE_SITE}/frameworks/${version%.*}/${pkgname#kf6-}-${version}.tar.xz"
-checksum=aee3405475bfed6187abc483df6baf48e89b2b2505ee0acc1c8d37728fb9c786
+checksum=f3959f4a5956a29ce9bd083410d7df63d4f93a1a4e451cb87c2ccf834995e3ca
 
 # stage builds
 makedepends+=" kf6-base"
